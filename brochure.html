@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Soundarya Residence — Client Portfolio PDF</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 12mm 12mm 13mm 12mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #181c22;
+      font-size: 9.2pt;
+      line-height: 1.42;
+      background: #fff;
+    }
+    .page {
+      page-break-after: always;
+    }
+    .page:last-child {
+      page-break-after: auto;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #181c22;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      font-size: 8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #4e5662;
+    }
+    .top-bar strong { color: #181c22; }
+    .cover-header {
+      background: #12161b;
+      color: #f7f5f0;
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .kicker {
+      font-family: Consolas, monospace;
+      font-size: 7.8pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #d7ab79;
+      margin-bottom: 4px;
+    }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 22pt;
+      margin: 0 0 6px;
+      line-height: 1.12;
+    }
+    .cover-sub {
+      margin: 0;
+      font-size: 9.2pt;
+      color: rgba(247, 245, 240, 0.8);
+    }
+    .hero-main-img {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #d9d3c7;
+      margin-bottom: 10px;
+    }
+    .hero-main-img img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+    .carousel-strip-label {
+      font-family: Consolas, monospace;
+      font-size: 7.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #b6834c;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+    .carousel-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .carousel-card {
+      border: 1px solid #ddd6c9;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #faf8f4;
+    }
+    .carousel-card img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+    .carousel-card .cc-body {
+      padding: 6px 8px;
+    }
+    .carousel-card strong {
+      display: block;
+      font-size: 8pt;
+      color: #181c22;
+    }
+    .carousel-card span {
+      display: block;
+      font-size: 7pt;
+      color: #5c6470;
+    }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .kpi-box {
+      border: 1px solid #dfd9cd;
+      border-top: 3px solid #b6834c;
+      border-radius: 6px;
+      padding: 7px 8px;
+      background: #faf9f6;
+    }
+    .kpi-box strong {
+      display: block;
+      font-size: 10.5pt;
+      color: #181c22;
+    }
+    .kpi-box span {
+      display: block;
+      font-size: 7pt;
+      color: #5c6470;
+    }
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 15pt;
+      margin: 0 0 8px;
+      border-bottom: 1px solid #e2ddd2;
+      padding-bottom: 4px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .plan-box {
+      border: 1px solid #dcd6ca;
+      border-radius: 8px;
+      padding: 8px;
+      background: #fff;
+    }
+    .plan-box h3 {
+      margin: 0 0 4px;
+      font-size: 9.5pt;
+      color: #1e3d5f;
+    }
+    .plan-box img {
+      width: 100%;
+      max-height: 295px;
+      object-fit: contain;
+      display: block;
+      background: #fff;
+    }
+    .plan-box.compact img {
+      max-height: 215px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.6pt;
+      margin-bottom: 8px;
+    }
+    th, td {
+      border: 1px solid #e2ddd2;
+      padding: 4px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f2efe8;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 6.9pt;
+      letter-spacing: 0.04em;
+    }
+    .mono {
+      font-family: Consolas, monospace;
+      color: #1e3d5f;
+    }
+    .notes-box {
+      background: #faf8f4;
+      border: 1px solid #e2ddd2;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 7.8pt;
+    }
+    .notes-box ul {
+      margin: 4px 0 0;
+      padding-left: 16px;
+    }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1: COVER + 3D ELEVATION CAROUSEL SHOWCASE -->
+  <section class="page">
+    <div class="top-bar">
+      <strong>Roofline Interior and Constructions</strong>
+      <span>Client Construction Portfolio · Soundarya Layout</span>
+    </div>
+
+    <div class="cover-header">
+      <div class="kicker">Architectural &amp; Structural Engineering Dossier · Client: Mr. Hariharan</div>
+      <h1>Proposed Residential Building at Soundarya Layout</h1>
+      <p class="cover-sub">
+        30'-0" × 40'-0" North-Facing Residence (G + 2 + Terrace Skylight) · Engineered with M25 Concrete &amp; Fe-550 Steel for G+3+SHR Capacity
+      </p>
+    </div>
+
+    <div class="hero-main-img">
+      <img src="assets/renders/elevation-front.jpg" alt="Front 3D Elevation" />
+    </div>
+
+    <div class="carousel-strip-label">3D Elevation Gallery — Multi-Angle Exterior Carousel</div>
+    <div class="carousel-strip">
+      <div class="carousel-card">
+        <img src="assets/renders/elevation-front.jpg" alt="Front 3D Elevation" />
+        <div class="cc-body">
+          <strong>01 · Front Elevation</strong>
+          <span>North road facade, gate &amp; timber louvers</span>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="assets/renders/elevation-ne.jpg" alt="North-East Perspective" />
+        <div class="cc-body">
+          <strong>02 · North-East Perspective</strong>
+          <span>Golden-hour 3/4 view &amp; East wall lighting</span>
+        </div>
+      </div>
+      <div class="carousel-card">
+        <img src="assets/renders/elevation-nw.jpg" alt="North-West Dusk Perspective" />
+        <div class="cc-body">
+          <strong>03 · North-West Dusk View</strong>
+          <span>Stone cladding tower &amp; pergola overhang</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi-box"><strong>30' × 40'</strong><span>1,200 sq.ft. North Plot</span></div>
+      <div class="kpi-box"><strong>G + 2 + SHR</strong><span>G+3+SHR Structural Design</span></div>
+      <div class="kpi-box"><strong>M25 / Fe-550</strong><span>IS:456 &amp; IS:13920 Specs</span></div>
+      <div class="kpi-box"><strong>170 kN/m²</strong><span>SBC (Ace Geo Tech GT-5368)</span></div>
+      <div class="kpi-box"><strong>24 Sheets</strong><span>7 Drawing Packages</span></div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: GROUND & FIRST FLOOR ARCHITECTURAL PLANS -->
+  <section class="page">
+    <div class="top-bar">
+      <strong>Section 01 · Architectural Floor Plans</strong>
+      <span>Ground Floor (11'-6") &amp; First Floor (10'-6")</span>
+    </div>
+    <h2>Ground Floor &amp; First Floor Plans</h2>
+    <div class="two-col">
+      <div class="plan-box">
+        <h3>Ground Floor Plan · Height: 11'-6"</h3>
+        <img src="assets/drawings/01-floor-plans-1.png" alt="Ground Floor Plan" />
+      </div>
+      <div class="plan-box">
+        <h3>First Floor Plan · Height: 10'-6"</h3>
+        <img src="assets/drawings/01-floor-plans-2.png" alt="First Floor Plan" />
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Floor Level</th>
+          <th>Height</th>
+          <th>Primary Spaces &amp; Verified Dimensions</th>
+          <th>Key Design Features</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Ground Floor</strong></td>
+          <td class="mono">11'-6"</td>
+          <td>Parking (24'-11"×15'-2"), Living (19'-5"×8'-6"), Kitchen (13'-0"×9'-3"), Utility (8'-8"×4'-2"), Bed Room (11'-0"×11'-1"), C-Toilet (5'-0"×5'-8"), Puja (4'-0"×4'-0")</td>
+          <td>Twin covered car bay, East landscape strip, inverted beams for clean soffit</td>
+        </tr>
+        <tr>
+          <td><strong>First Floor</strong></td>
+          <td class="mono">10'-6"</td>
+          <td>Formal Living (15'-9"×19'-2"), Dining + Breakfast Counter, Kitchen (11'-0"×12'-0"), Utility (11'-0"×4'-2"), Bed Room (13'-0"×11'-1"), A-Toilet (5'-0"×6'-0"), Puja (7'-5"×5'-7")</td>
+          <td>Grand double-door MD1 (5'-0"×8'-6"), East Bay Window BW (6'-9"×4'-0")</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- PAGE 3: SECOND FLOOR, TERRACE, OPENINGS & STAIRCASE -->
+  <section class="page">
+    <div class="top-bar">
+      <strong>Section 02 · Upper Levels, Fenestration &amp; Staircase</strong>
+      <span>Second Floor (9'-6") · Terrace (9'-0" SHR)</span>
+    </div>
+    <h2>Second Floor, Terrace &amp; Opening Schedules</h2>
+    <div class="two-col">
+      <div class="plan-box">
+        <h3>Second Floor Plan · Height: 9'-6"</h3>
+        <img src="assets/drawings/01-floor-plans-3.png" alt="Second Floor Plan" />
+      </div>
+      <div class="plan-box">
+        <h3>Terrace Floor Plan · SHR Height: 9'-0"</h3>
+        <img src="assets/drawings/01-floor-plans-4.png" alt="Terrace Floor Plan" />
+      </div>
+    </div>
+    <div class="two-col">
+      <div>
+        <table>
+          <thead><tr><th>Mark</th><th>Opening</th><th>Size (W × H)</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">MD / MD1</td><td>Main Doors (GF / FF)</td><td class="mono">3'-6"×7'-6" / 5'-0"×8'-6"</td></tr>
+            <tr><td class="mono">D1 / D1A</td><td>Bedroom / Threshold Door</td><td class="mono">3'-0"×7'-0"</td></tr>
+            <tr><td class="mono">D2</td><td>Toilet Door</td><td class="mono">2'-6"×7'-0"</td></tr>
+            <tr><td class="mono">W1 / W2</td><td>Living / Bedroom Windows</td><td class="mono">5'-0"×4'-0" / 2'-0"×4'-0"</td></tr>
+            <tr><td class="mono">W3 / W4 / W5</td><td>Upper Windows</td><td class="mono">4'×4' / 3'×4' / 2'×6'</td></tr>
+            <tr><td class="mono">BW / SW</td><td>Bay / Stairwell Window</td><td class="mono">6'-9"×4'-0" / 2'-0"×3'-0"</td></tr>
+            <tr><td class="mono">KW / KW1 / V</td><td>Kitchen / Ventilator</td><td class="mono">4'×3' / 3'-6"×3' / 2'×3'</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <table>
+          <thead><tr><th>Stair Flight (Waist Slab)</th><th>Riser</th><th>Tread</th></tr></thead>
+          <tbody>
+            <tr><td>GF to First Floor</td><td class="mono">6.5" (166 mm)</td><td class="mono">10"</td></tr>
+            <tr><td>FF to Second Floor</td><td class="mono">6.0" (152 mm)</td><td class="mono">10"</td></tr>
+            <tr><td>SF to Terrace Floor</td><td class="mono">5.4" (137 mm)</td><td class="mono">10"</td></tr>
+          </tbody>
+        </table>
+        <div class="notes-box">
+          <strong>Second Floor &amp; Borewell Highlights:</strong>
+          <ul>
+            <li>Informal Living (14'-3"×12'-3"), Rear Suite (14'-1"×11'-1" + 10'-4"×5' Tub Bath), Front Suite (11'-11"×11'-0" + 5'×11' Bath), Lobby (6'-9"×6'-9"), Balconies (9'-0"×4'-1" &amp; 3'-6"×5'-9").</li>
+            <li>Terrace Skylight cutout over stairwell; Borewell located 18'-4" from right edge &amp; 4'-6" from North boundary.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 4: COLUMNS, FOOTINGS & PLINTH -->
+  <section class="page">
+    <div class="top-bar">
+      <strong>Section 03 · Structural Foundation &amp; Columns (IFC)</strong>
+      <span>12.03.2026 &amp; 26.03.2026</span>
+    </div>
+    <h2>Column Layout, Footings &amp; Plinth System</h2>
+    <div class="two-col">
+      <div class="plan-box compact">
+        <h3>Column Marking Layout (C1–C12)</h3>
+        <img src="assets/drawings/03-columns-footings-1.png" alt="Column Marking Layout" />
+      </div>
+      <div class="plan-box compact">
+        <h3>Footing Layout (F1–F5 &amp; CF1–CF4)</h3>
+        <img src="assets/drawings/03-columns-footings-3.png" alt="Footing Layout" />
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Column</th><th>Size</th><th>Fdn → GF / FF</th><th>FF → SF</th><th>SF → SHR / Termination</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="mono">C1</td><td class="mono">9"×18"</td><td class="mono">04-Y20 + 06-Y16</td><td class="mono">04-Y20 + 06-Y16</td><td>Terminates 3'-0" above SF Roof FFL</td></tr>
+        <tr><td class="mono">C2 / C8</td><td class="mono">9"×18"</td><td class="mono">04-Y16 + 4/6-Y12</td><td class="mono">C2: 4Y16+4Y12 / C8: 8Y16</td><td>08-Y12 continues to SHR</td></tr>
+        <tr><td class="mono">C3 / C6</td><td class="mono">9"×24"</td><td class="mono">12-Y16 / 14-Y16</td><td class="mono">12-Y16 / 14-Y16</td><td>Terminates 3'-0" above SF Roof FFL</td></tr>
+        <tr><td class="mono">C4 / C10</td><td class="mono">9"×24"</td><td class="mono">14-Y16 / 12-Y16</td><td>Terminates at FF Roof FFL</td><td>—</td></tr>
+        <tr><td class="mono">C5</td><td class="mono">9"×24"→9"×18"</td><td class="mono">14-Y16</td><td class="mono">14-Y16</td><td>08-Y12 (9"×18") continues to SHR</td></tr>
+        <tr><td class="mono">C7 / C11</td><td class="mono">9"×18"</td><td class="mono">4Y16+6Y12 / 8Y12</td><td>Terminates at GF Roof FFL</td><td>—</td></tr>
+        <tr><td class="mono">C9 / C12</td><td class="mono">9"×30" / 9"×24"</td><td class="mono">14Y20+2Y16 / 6Y20+8Y16</td><td class="mono">12-Y16 / 14-Y16</td><td>Terminates 3'-0" above SF Roof FFL</td></tr>
+        <tr><td class="mono">FC1</td><td class="mono">9"×18" (Float)</td><td colspan="2" class="mono">Starts on GF Roof Beam B7 (18"×18") · 10-Y16, Y8@6"CC</td><td>Supports upper corner framing</td></tr>
+      </tbody>
+    </table>
+    <table>
+      <thead>
+        <tr><th>Footing</th><th>Size ('A'×'B'×'D')</th><th>Reinforcement</th><th>Plinth Beams (26.03.2026)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="mono">F1 – F4</td><td class="mono">5'-9"×7'-9" to 8'-3"×9'-6" × 24"</td><td class="mono">Y10 @ 4" CC</td><td rowspan="3">PB1–PB4 (9"×15" &amp; 6"×15"), PB5–PB8 (9"×18") over compacted soil fill (95% Proctor) &amp; 3" PCC (1:3:6). Dual plinth levels: +1'-6" &amp; +2'-0".</td></tr>
+        <tr><td class="mono">F5</td><td class="mono">4'-3" × 5'-0" × 15"</td><td class="mono">Y10 @ 6" CC</td></tr>
+        <tr><td class="mono">CF1–CF3 / FB1</td><td class="mono">6'-3"×19'-3" / 6'-9"×20'-6" / 8'-9"×10'-0"</td><td class="mono">Y10/Y12 @ 4"–6" CC</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- PAGE 5: ROOF SLABS & BEAMS -->
+  <section class="page">
+    <div class="top-bar">
+      <strong>Section 04 · Roof Slab Formwork &amp; Beam Systems</strong>
+      <span>GF (27.04.2026) · FF (15.06.2026) · SF (09.08.2026)</span>
+    </div>
+    <h2>Slab &amp; Beam Structural Engineering</h2>
+    <div class="two-col">
+      <div class="plan-box compact">
+        <h3>GF Roof Formwork Layout (27.04.2026)</h3>
+        <img src="assets/drawings/05-gf-roof-1.png" alt="GF Roof Formwork" />
+      </div>
+      <div class="plan-box compact">
+        <h3>GF Roof Beam Details (B1–B18 &amp; B7)</h3>
+        <img src="assets/drawings/05-gf-roof-4.png" alt="GF Roof Beam Details" />
+      </div>
+      <div class="plan-box compact">
+        <h3>FF Roof Formwork Layout (15.06.2026)</h3>
+        <img src="assets/drawings/06-ff-roof-1.png" alt="FF Roof Formwork" />
+      </div>
+      <div class="plan-box compact">
+        <h3>SF Roof Formwork Layout (09.08.2026)</h3>
+        <img src="assets/drawings/07-sf-roof-1.png" alt="SF Roof Formwork" />
+      </div>
+    </div>
+    <div class="notes-box">
+      <strong>Structural Quality &amp; Execution Standards (M25 Concrete · Fe-550 TOR Steel):</strong>
+      <ul>
+        <li><strong>Ground Floor Roof:</strong> 5", 6" &amp; 7" slabs; heavy 18"×18" transfer beam B7 (4-Y25 + 4-Y20) carries floating column FC1 over twin parking bay; concealed beams CB1 (18"×5") &amp; CB2 (12"×6") and inverted beam B16.</li>
+        <li><strong>First Floor Roof:</strong> Sunken bathroom slabs with lightweight cinder fill (≤ 8 kN/m³), inverted beams B1 &amp; B6, and primary beam B4 (24"×24").</li>
+        <li><strong>Second Floor Roof:</strong> 7" slab around skylight/stairwell with diagonal concealed beam CB2 (18"×6"), ventilator beam projections, and 3'-0" column dowel stubs above Terrace FFL.</li>
+      </ul>
+    </div>
+  </section>
+</body>
+</html>

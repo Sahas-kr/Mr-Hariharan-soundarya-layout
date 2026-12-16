@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soundarya Residence — Client Construction Portfolio | Roofline Interior &amp; Constructions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">R</div>
+        <div class="brand-text">
+          <strong>ROOFLINE INTERIOR &amp; CONSTRUCTIONS</strong>
+          <span>Architects &amp; Structural Consultants</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#architecture">Floor Plans</a>
+        <a href="#structural">Structural Engineering</a>
+        <a href="#specifications">Openings &amp; Stairs</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#archive">Drawing Archive (24)</a>
+      </nav>
+      <div class="header-actions">
+        <a href="Soundarya-Residence-Client-Portfolio.pdf" target="_blank" rel="noopener" class="btn btn-outline-light">Client Portfolio PDF ↗</a>
+        <button type="button" class="btn btn-primary" id="printPortfolioBtn">Print View</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Showcase -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">Client Project Dossier · Soundarya Layout</div>
+            <h1>Proposed Residence for Mr. Hariharan</h1>
+            <p class="hero-lead">
+              A complete architectural and structural engineering portfolio for a custom north-facing G+2 residence with rooftop skylight deck, engineered with M25 concrete, Fe-550 reinforcement, and future-ready G+3+SHR structural capacity.
+            </p>
+            <div class="hero-meta-grid">
+              <div class="hero-meta-item">
+                <span>Client</span>
+                <strong>Mr. Hariharan</strong>
+              </div>
+              <div class="hero-meta-item">
+                <span>Location &amp; Orientation</span>
+                <strong>Soundarya Layout · North-Facing Road</strong>
+              </div>
+              <div class="hero-meta-item">
+                <span>Architects &amp; Structural Consultants</span>
+                <strong>Roofline Interior and Constructions</strong>
+              </div>
+              <div class="hero-meta-item">
+                <span>Drawing Package Status</span>
+                <strong>R1 Approved &amp; IFC Structural Set (24 Sheets)</strong>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <a href="#architecture" class="btn btn-primary">Explore Floor Plans</a>
+              <a href="#structural" class="btn btn-outline-light">Inspect Structural Engineering</a>
+              <a href="#archive" class="btn btn-outline-light">Browse All 24 Sheets</a>
+            </div>
+          </div>
+
+          <div class="hero-visual-card" id="elevationCarousel">
+            <div class="carousel-viewport">
+              <div class="carousel-track" id="carouselTrack"></div>
+              <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Previous 3D elevation">‹</button>
+              <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="Next 3D elevation">›</button>
+              <button type="button" class="carousel-zoom-btn" id="carouselZoomBtn" title="Open full-screen zoom">⤢ Zoom</button>
+            </div>
+            <div class="hero-visual-caption">
+              <div>
+                <strong id="carouselTitle" style="display:block; color:#fff; font-size:0.86rem;">Front 3D Elevation (North Road Facade)</strong>
+                <span id="carouselCaption" style="font-size:0.74rem; color:rgba(247,245,240,0.68);"></span>
+              </div>
+              <span class="tag-badge" id="carouselBadge">3D Elevation · 1 / 3</span>
+            </div>
+            <div class="carousel-thumbs" id="carouselThumbs" aria-label="3D Elevation Views"></div>
+            <!-- Print-only 3-panel carousel strip so all 3 views appear in printed PDF -->
+            <div class="print-elevation-strip" id="printElevationStrip"></div>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-value">30' × 40'</div>
+            <div class="kpi-label">Plot Footprint (1,200 sq.ft.)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">G + 2 + SHR</div>
+            <div class="kpi-label">Built Form (G+3+SHR Capacity)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">M25 / Fe-550</div>
+            <div class="kpi-label">Concrete &amp; TOR Steel Grade</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">170 kN/m²</div>
+            <div class="kpi-label">Design Soil SBC (GT-5368)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">24 Sheets</div>
+            <div class="kpi-label">7 Complete Drawing Packages</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Architectural Floor Plans -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">01 · Architectural Design</div>
+            <h2 class="section-title">Interactive Floor-by-Floor Explorer</h2>
+          </div>
+          <p class="section-subtitle">
+            Select any level to inspect its exact room dimensions, circulation, natural ventilation openings, and high-resolution working plan. Click any blueprint to zoom.
+          </p>
+        </div>
+
+        <div class="tab-bar" id="floorTabBar" role="tablist" aria-label="Floor Levels"></div>
+        <div class="floor-explorer" id="floorExplorer"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Structural Engineering Dossier -->
+    <section id="structural" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">02 · Structural Engineering</div>
+            <h2 class="section-title">Columns, Footings, Plinth &amp; Slab Systems</h2>
+          </div>
+          <p class="section-subtitle">
+            Every structural member is detailed per IS:456, IS:2502, and IS:13920 ductile detailing standards with full site coordination notes.
+          </p>
+        </div>
+
+        <div class="standards-grid">
+          <div class="standard-card">
+            <div class="std-label">Concrete &amp; Steel</div>
+            <div class="std-value">M25 · Fe-550 TOR</div>
+            <p>Leveling PCC 1:3:6; cover blocks CC 1:3; lap length 50× bar diameter in tension.</p>
+          </div>
+          <div class="standard-card">
+            <div class="std-label">Geotechnical Design</div>
+            <div class="std-value">170 kN/m² SBC</div>
+            <p>Ace Geo Tech &amp; Infra (Report No. GT-5368). Minimum 6'-0" excavation from NGL.</p>
+          </div>
+          <div class="standard-card">
+            <div class="std-label">Clear Cover Specs</div>
+            <div class="std-value">2" / 1.5" / 1"</div>
+            <p>Footing 2", Column 1.5", Beam &amp; Slab 1", RC Wall 1" (Earth) / 1.25" (Water).</p>
+          </div>
+          <div class="standard-card">
+            <div class="std-label">Structural Frame</div>
+            <div class="std-value">12 Columns + FC1</div>
+            <p>Designed for G+3+SHR load transfer, 18"×18" parking transfer beam &amp; cinder fills ≤ 8 kN/m³.</p>
+          </div>
+        </div>
+
+        <div class="tab-bar" id="structuralTabBar" role="tablist" aria-label="Structural Packages"></div>
+        <div id="structuralStage"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Openings & Staircase -->
+    <section id="specifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">03 · Fenestration &amp; Vertical Circulation</div>
+            <h2 class="section-title">Schedule of Openings &amp; Staircase Specs</h2>
+          </div>
+          <p class="section-subtitle">
+            Standardized door, window, bay-window, and waist-slab staircase schedule extracted from Revision R1 approval sheets (01 &amp; 02 of 03).
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="table-card">
+            <div class="table-card-head">
+              <h4>Schedule of Openings</h4>
+              <span>Sheets 01 &amp; 02 of 03</span>
+            </div>
+            <div class="table-scroll">
+              <table class="spec-table" id="openingsTable"></table>
+            </div>
+          </div>
+
+          <div class="struct-preview-stack">
+            <div class="table-card">
+              <div class="table-card-head">
+                <h4>Staircase Geometry</h4>
+                <span>Waist Slab</span>
+              </div>
+              <div class="table-scroll">
+                <table class="spec-table" id="staircaseTable"></table>
+              </div>
+            </div>
+
+            <div class="table-card">
+              <div class="table-card-head">
+                <h4>Engineering Notes Summary</h4>
+                <span>IS:456 / IS:13920</span>
+              </div>
+              <div style="padding: 1.15rem 1.25rem; font-size: 0.85rem; color: var(--text-secondary);">
+                <ul class="highlights-list">
+                  <li>Loose strata or over-excavation at foundation level filled with 1:3:6 PCC.</li>
+                  <li>Waterproofing extends along foundation/plinth beam per site condition.</li>
+                  <li>Sunken bathroom slabs filled with lightweight cinder (density ≤ 8 kN/m³).</li>
+                  <li>All ventilator beam bottom projections match architectural working drawings.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Engineering Release Timeline -->
+    <section id="timeline" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">04 · Engineering Progression</div>
+            <h2 class="section-title">Drawing Release &amp; Milestone Sequence</h2>
+          </div>
+          <p class="section-subtitle">
+            Chronological progression from architectural approval through foundation, plinth, and multi-level slab structural releases.
+          </p>
+        </div>
+        <div class="timeline" id="timelineGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Complete Drawing Sheet Archive & PDFs -->
+    <section id="archive" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">05 · Complete Technical Dossier</div>
+            <h2 class="section-title">All 24 Drawing Sheets &amp; Source PDFs</h2>
+          </div>
+          <p class="section-subtitle">
+            Filter by discipline to inspect every drawing sheet in full resolution, or open the original multi-page PDF packages below.
+          </p>
+        </div>
+
+        <div class="tab-bar" id="archiveFilterBar"></div>
+        <div class="gallery-grid" id="archiveGrid"></div>
+
+        <div style="margin-top: 3rem;">
+          <div class="section-kicker">Original Source PDF Sets</div>
+          <h3 style="font-family: var(--font-display); font-size: 1.75rem; margin: 0 0 1rem;">Download or Open Complete PDF Packages</h3>
+          <div class="pdf-grid" id="pdfGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Proposed Residential Building at Soundarya Layout</strong> · Client: Mr. Hariharan<br />
+        Architects &amp; Structural Consultants: <strong>Roofline Interior and Constructions</strong>
+      </div>
+      <div>
+        30'-0" × 40'-0" North-Facing Plot · G+2 + Terrace (G+3+SHR Structural Design) · M25 / Fe-550
+      </div>
+    </div>
+  </footer>
+
+  <!-- Zoomable Blueprint Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-toolbar">
+      <div class="lightbox-title">
+        <strong id="lbTitle">Drawing Title</strong>
+        <span id="lbSubtitle">Metadata</span>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lbPrevBtn" title="Previous sheet">← Prev</button>
+        <button type="button" class="lb-btn" id="lbNextBtn" title="Next sheet">Next →</button>
+        <button type="button" class="lb-btn" id="lbZoomOutBtn" title="Zoom out">−</button>
+        <button type="button" class="lb-btn" id="lbZoomResetBtn" title="Reset zoom">100%</button>
+        <button type="button" class="lb-btn" id="lbZoomInBtn" title="Zoom in">+</button>
+        <a class="lb-btn" id="lbPdfLink" href="#" target="_blank" rel="noopener">Open PDF ↗</a>
+        <button type="button" class="lb-btn" id="lbCloseBtn" title="Close (Esc)">✕ Close</button>
+      </div>
+    </div>
+    <div class="lightbox-viewport" id="lbViewport">
+      <img id="lbImage" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
